@@ -9,7 +9,7 @@ int main() {
     cin >> b;
 
     int tong = a + b;
-    cout << "Tong a + b = " << tong << endl;
+    cout << "Tong a - b = " << tong << endl;
 
     return 0;
 }
